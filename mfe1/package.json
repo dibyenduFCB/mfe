@@ -1,0 +1,24 @@
+{
+  "name": "mfe1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+  "start": "webpack serve --config webpack.config.js --mode development",
+    "start:federated": "npm run start --env federated"
+  },
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.11.4",
+    "@testing-library/react": "^11.1.0",
+    "@testing-library/user-event": "^12.1.10",
+  "react": "^18.3.1",
+  "react-dom": "^18.3.1",
+  "react-scripts": "5.0.1",
+  "web-vitals": "^3.3.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
