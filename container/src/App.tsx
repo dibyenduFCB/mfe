@@ -1,6 +1,7 @@
 import React, { lazy, Suspense } from "react";
 import Header from "./Header";
 import SearchComponent from "./SearchComponent";
+import PaginationComponent from "./PaginationComponent";
 
 // Dynamically import mfe1 using Module Federation
 const MFE1App = lazy(() => import("mfe1/app"));
@@ -11,10 +12,13 @@ const App: React.FC = () => (
     <main style={{ padding: 20 }}>
       <section style={{ marginTop: 20 }}>
         <h1>Container (Root MFE)</h1>
-        <p>This is the main container application with React 18 features demo.</p>
+        <p>This is the main container application with React 18 & TanStack Query demos.</p>
         
         {/* React 18 Features Component */}
         <SearchComponent />
+        
+        {/* TanStack Query Pagination Component */}
+        <PaginationComponent />
         
         {/* Load MFE1 component here */}
         <section style={{ marginTop: 30 }}>
